@@ -1,1 +1,5 @@
-print(teste) # type: ignore
+print("teste")
+
+pritn("testando novamente")
+
+
